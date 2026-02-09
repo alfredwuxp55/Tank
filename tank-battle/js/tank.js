@@ -11,7 +11,7 @@ class Tank {
         this.direction = direction;
         this.active = true;
         
-        this.baseSpeed = 2;
+        this.baseSpeed = 1;
         this.speed = this.baseSpeed;
         this.bulletSpeed = 6;
         this.maxBullets = 1;
@@ -330,23 +330,23 @@ class EnemyTank extends Tank {
         switch(this.enemyType) {
             case CONSTANTS.TANK_ENEMY_BASIC:
                 this.hp = 1;
-                this.speed = 1.5;
+                this.speed = 0.75;
                 this.score = 100;
                 break;
             case CONSTANTS.TANK_ENEMY_FAST:
                 this.hp = 1;
-                this.speed = 3;
+                this.speed = 1.5;
                 this.score = 200;
                 break;
             case CONSTANTS.TANK_ENEMY_POWER:
                 this.hp = 1;
-                this.speed = 1.5;
+                this.speed = 0.75;
                 this.shootCooldownMax = 8;
                 this.score = 300;
                 break;
             case CONSTANTS.TANK_ENEMY_ARMOR:
                 this.hp = 4;
-                this.speed = 1;
+                this.speed = 0.5;
                 this.score = 400;
                 break;
         }
