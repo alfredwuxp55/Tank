@@ -14,10 +14,6 @@ class Bullet {
         this.active = true;
         this.damage = isEnhanced ? 2 : 1;
         
-        // 根据方向调整位置（从坦克中心发射）
-        this.x += 12;
-        this.y += 12;
-        
         // 记录已经击中的目标，防止同一子弹多次判定
         this.hitTargets = new Set();
     }
