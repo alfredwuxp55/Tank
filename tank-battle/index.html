@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>双人经典坦克大战 - Tank Battle</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🎮 双人经典坦克大战</h1>
+            <p class="subtitle">双人协作，保卫基地，消灭所有敌人！</p>
+        </div>
+        
+        <div class="game-wrapper">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+        
+        <div class="controls-info">
+            <div class="player-controls">
+                <h3>🩵 玩家1 (青色)</h3>
+                <div class="keys">
+                    <span class="key">W</span>
+                    <span class="key">A</span>
+                    <span class="key">S</span>
+                    <span class="key">D</span>
+                    <span class="key wide">空格</span>
+                </div>
+                <p>移动 + 射击</p>
+            </div>
+            
+            <div class="game-tips">
+                <h3>📋 游戏说明</h3>
+                <ul>
+                    <li>消灭所有敌人坦克进入下一关</li>
+                    <li>保护老家（金色鹰标）不被摧毁</li>
+                    <li>砖墙可摧毁，钢墙需升级后才能破坏</li>
+                    <li>共5个关卡，难度递增</li>
+                </ul>
+            </div>
+            
+            <div class="player-controls">
+                <h3>🩷 玩家2 (粉色)</h3>
+                <div class="keys">
+                    <span class="key">↑</span>
+                    <span class="key">←</span>
+                    <span class="key">↓</span>
+                    <span class="key">→</span>
+                    <span class="key wide">回车</span>
+                </div>
+                <p>移动 + 射击</p>
+            </div>
+        </div>
+        
+        <div class="enemy-types">
+            <h3>👾 敌人类型</h3>
+            <div class="enemy-list">
+                <div class="enemy-item">
+                    <span class="enemy-color basic"></span>
+                    <span>基础型 - 100分</span>
+                </div>
+                <div class="enemy-item">
+                    <span class="enemy-color fast"></span>
+                    <span>快速型 - 200分</span>
+                </div>
+                <div class="enemy-item">
+                    <span class="enemy-color power"></span>
+                    <span>火力型 - 300分</span>
+                </div>
+                <div class="enemy-item">
+                    <span class="enemy-color armor"></span>
+                    <span>装甲型 - 400分</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 游戏脚本 -->
+    <script src="js/utils.js"></script>
+    <script src="js/bullet.js"></script>
+    <script src="js/tank.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
